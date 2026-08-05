@@ -24,6 +24,46 @@
   color: white;
 }
 
+.header {
+  background-color: blue;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100px;
+  color: white;
+  font-size: xx-large;
+  font-weight: bolder;
+}
+
+.container {
+  background-color: white;
+}
+
+.header {
+  background-color: blue;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100px;
+  color: white;
+  font-size: xx-large;
+  font-weight: bolder;
+}
+
+.form {
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  padding: 16px;
+}
+
+.row {
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+  align-items: center;
+}
+
 .App-link {
   color: #61dafb;
 }
